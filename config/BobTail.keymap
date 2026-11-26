@@ -10,7 +10,8 @@
 
 &mt {
     flavor = "balanced";
-    quick-tap-ms = <0>;
+    tapping-term-ms = <300>;
+    quick-tap-ms = <175>;
 };
 
 / {
@@ -25,11 +26,6 @@
         Right_Click {
             bindings = <&mkp MB2>;
             key-positions = <19 20>;
-        };
-
-        Space {
-            bindings = <&kp SPACE>;
-            key-positions = <37 36>;
         };
     };
 
