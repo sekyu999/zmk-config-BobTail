@@ -69,9 +69,9 @@
             bindings =
                 <&none>,          /* right */
                 <&none>,          /* left  */
-                <&kp LS(TAB)>,    /* up    */
-                <&kp TAB>;        /* down  */
-            tick = <25>;
+                <&kp TAB>,        /* up  */
+                <&kp LS(TAB)>;    /* down    */
+            tick = <40>;
         };
 
         /* layer 5: VOLUME -- ball up = louder */
