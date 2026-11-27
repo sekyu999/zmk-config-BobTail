@@ -69,8 +69,8 @@
             bindings =
                 <&none>,          /* right */
                 <&none>,          /* left  */
-                <&kp TAB>,        /* up  */
-                <&kp LS(TAB)>;    /* down    */
+                <&kp LS(TAB)>,    /* up    */
+                <&kp TAB>;        /* down  */
             tick = <40>;
         };
 
