@@ -39,7 +39,7 @@
 
         Middle_Click {
             bindings = <&mkp MB3>;
-            key-positions = <12 13>;
+            key-positions = <18 20>;
         };
 
         Tab {
@@ -166,10 +166,10 @@
 
         default_layer {
             bindings = <
-&kp Q   &kp W      &kp E         &kp R               &kp T                                                       &kp Y        &kp U  &lt 5 I              &kp O    &kp P
-&kp A   &kp S      &kp D         &kp F               &kp G                 &trans           &kp LA(LG(C_POWER))  &kp H        &kp J  &lt 3 K              &kp L    &kp SEMICOLON
-&kp Z   &kp X      &kp C         &kp V               &kp B                 &trans           &bt BT_NXT           &kp N        &kp M  &app_ht_mac 4 COMMA  &kp DOT  &kp SLASH
-&trans  &kp LCTRL  &kp LEFT_ALT  &mt LEFT_GUI LANG2  &mt LEFT_SHIFT SPACE  &lt 1 LANG1      &kp BACKSPACE        &lt 2 ENTER                                       &trans
+&kp Q   &kp W      &kp E         &kp R               &kp T                                                        &kp Y        &kp U  &lt 5 I              &kp O    &kp P
+&kp A   &kp S      &kp D         &kp F               &kp G                 &trans            &kp LA(LG(C_POWER))  &kp H        &kp J  &lt 3 K              &kp L    &kp SEMICOLON
+&kp Z   &kp X      &kp C         &kp V               &kp B                 &bt BT_SEL 1      &bt BT_SEL 0         &kp N        &kp M  &app_ht_mac 4 COMMA  &kp DOT  &kp SLASH
+&trans  &kp LCTRL  &kp LEFT_ALT  &mt LEFT_GUI LANG2  &mt LEFT_SHIFT SPACE  &lt 1 LANG1       &kp BACKSPACE        &lt 2 ENTER                                       &trans
             >;
 
             sensor-bindings = <&encoder_msc_down_up>;
