@@ -71,7 +71,7 @@
                 <&none>,          /* left  */
                 <&kp LS(TAB)>,    /* up    */
                 <&kp TAB>;        /* down  */
-            tick = <12>;
+            tick = <25>;
         };
 
         /* layer 5: VOLUME -- ball up = louder */
