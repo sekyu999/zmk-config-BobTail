@@ -84,6 +84,11 @@
             key-positions = <20 21>;
             layers = <1>;
         };
+
+        Space {
+            bindings = <&kp SPACE>;
+            key-positions = <38 37>;
+        };
     };
 
     conditional_layers {
